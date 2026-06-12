@@ -28,8 +28,8 @@ To comply with UK Biobank data use and non-disclosure agreements, this repositor
 The pipeline successfully isolates significant functional connectivity correlates of log-transformed HF-HRV. 
 
 *Top highly significant edges (FDR p < 0.05):*
-* `edge_42`: t = 4.49, p < 0.001
-* `edge_105`: t = -3.85, p < 0.01
+* `edge_42`: t = 5.37, p < 0.001
+* `edge_171`: t = -3.66, p < 0.05
 
 *(See `data/volcano_plot.png` for the mass-univariate significance distribution).*
 
